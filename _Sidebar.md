@@ -6,3 +6,4 @@
 
 📄 프로젝트 관련 문서
 - [📁 폴더 구조도](https://github.com/Choi-Hyeok99/haengye_project/wiki/%F0%9F%93%81-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0%EB%8F%84)
+- [😃 ERD](https://github.com/Choi-Hyeok99/haengye_project/wiki/%F0%9F%98%83-ERD)
