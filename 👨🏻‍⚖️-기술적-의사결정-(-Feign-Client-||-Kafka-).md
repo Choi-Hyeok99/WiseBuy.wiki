@@ -1,4 +1,4 @@
-# 📌 기술적 의사결정: 모듈 간 통신
+# 👨🏻‍⚖️ 기술적 의사결정: 모듈 간 통신
 
 <details>
 <summary>Feign Client || Kafka</summary>
