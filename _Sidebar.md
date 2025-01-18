@@ -4,6 +4,10 @@
 
 - [모놀리식 vs MSA 아키텍처](https://github.com/Choi-Hyeok99/haengye_project/wiki/%F0%9F%8F%97%EF%B8%8F-%EB%AA%A8%EB%86%80%EB%A6%AC%EC%8B%9D-vs-MSA-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
+🔫 트러블 슈팅 
+- [🔫 ]
+- [🔫 ]
+
 
 📄 프로젝트 관련 문서
 - [📁 폴더 구조도](https://github.com/Choi-Hyeok99/haengye_project/wiki/%F0%9F%93%81-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0%EB%8F%84)
