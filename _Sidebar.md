@@ -6,7 +6,6 @@
 
 🔫 트러블 슈팅 
 - [동시성 제어 트러블 슈팅](https://github.com/Choi-Hyeok99/haengye_project/wiki/%F0%9F%94%AB-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
-- [🔫 ]
 
 
 📄 프로젝트 관련 문서
